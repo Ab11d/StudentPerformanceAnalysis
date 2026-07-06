@@ -4,7 +4,7 @@
 
 This project analyzes student performance data using Python, Pandas, and Matplotlib. The goal is to work like a data analyst by loading a dataset, exploring the data, creating calculated columns, answering analytical questions, filtering and sorting records, and visualizing key insights with charts.
 
-The dataset used in this project is `students.csv`.
+The dataset used in this project is `students_data.csv`.
 
 ## Dataset Description
 
@@ -29,7 +29,7 @@ The dataset contains student academic performance and attendance information.
 
 ### Part 1: Load the Dataset
 
-The project begins by importing the required libraries and loading the `students.csv` file into a Pandas DataFrame.
+The project begins by importing the required libraries and loading the `students_data.csv` file into a Pandas DataFrame.
 
 Tasks completed:
 
@@ -128,14 +128,14 @@ After creating the grade column, the number of students in each grade was counte
 ## How to Run the Project
 
 1. Open the notebook in Google Colab.
-2. Upload the `students.csv` file.
+2. Upload the `students_data.csv` file.
 3. Run each code cell from top to bottom.
 4. View the analysis results and charts.
 
 ## Files in This Repository
 
 ```text
-students.csv
+students_data.csv
 student-performance-analysis.ipynb
 README.md
 ```
