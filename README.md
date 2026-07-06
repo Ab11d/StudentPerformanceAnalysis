@@ -140,18 +140,6 @@ student-performance-analysis.ipynb
 README.md
 ```
 
-## Key Skills Practiced
-
-* Loading CSV files using Pandas
-* Exploring DataFrames
-* Checking missing values
-* Creating calculated columns
-* Filtering data
-* Sorting data
-* Performing basic data analysis
-* Creating charts using Matplotlib
-* Presenting insights from data
-
 ## Conclusion
 
 This project demonstrates how Python can be used to analyze student performance data. By using Pandas, the dataset was cleaned, explored, filtered, sorted, and analyzed. Matplotlib was then used to create visual charts that make the results easier to understand.
